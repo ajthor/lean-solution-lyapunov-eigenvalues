@@ -1,0 +1,12 @@
+name: certify
+
+on: workflow_dispatch
+
+jobs:
+  SameEigenvalues:
+    uses: ajthor/lean-controls-checker/.github/workflows/certify.yml@a5ab6e6efd0a128ed1ef52de00d325a007328803
+    permissions:
+      contents: read
+      id-token: write
+    with:
+      problem: 2612.00005v1/SameEigenvalues
