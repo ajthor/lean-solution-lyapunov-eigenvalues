@@ -1,6 +1,7 @@
 ---
 title: The two matrices from the Lyapunov equation have the same eigenvalues
 authors: lean-controls contributors
+license: Apache-2.0
 ai-use: Written with an AI assistant
 steps:
   - Matrix.exists_factor_of_nonResonant
