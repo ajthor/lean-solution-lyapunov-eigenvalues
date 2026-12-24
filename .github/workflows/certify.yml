@@ -4,7 +4,7 @@ on: workflow_dispatch
 
 jobs:
   SameEigenvalues:
-    uses: ajthor/lean-controls-checker/.github/workflows/certify.yml@a5ab6e6efd0a128ed1ef52de00d325a007328803
+    uses: ajthor/lean-controls-checker/.github/workflows/certify.yml@6ba74538ec19cbbf372fcdadc06a269eedd48031
     permissions:
       contents: read
       id-token: write
