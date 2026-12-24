@@ -4,9 +4,10 @@ on: workflow_dispatch
 
 jobs:
   certify:
-    uses: ajthor/lean-controls-checker/.github/workflows/certify.yml@e0918cddbd0a8d3867a8bf178859f704bbd3e1b9
+    uses: ajthor/lean-controls-checker/.github/workflows/certify.yml@7bfabae272393fbb8c22deea5ebf683a2b5f83b7
     permissions:
       contents: read
       id-token: write
     with:
-      problem: 2612.00005v3
+      problem: 2612.00027v1
+      path: robot-separation
