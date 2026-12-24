@@ -1,10 +1,12 @@
-# Two matrices from Lyapunov equations have the same eigenvalues
+# A conjecture on Lyapunov equations and principal angles in subspace identification
 
-A Lean proof of the part `SameEigenvalues` of problem ctrl:2612.00005v1 in the control problems
-registry.
+Problem 9.1 by Katrien De Cock and Bart De Moor, pp. 287–288.
+The registry supplies `Problem.lean` for ctrl:2612.00005v2.
 
-- [SOLUTION_SameEigenvalues.md](SOLUTION_SameEigenvalues.md) explains the proof.
-- [Solution.lean](Solution.lean) holds the final theorem.
+[Solution.lean](Solution.lean) proves `solution : CTRL0005.Problem` from the single
+block equation (1), the spectral hypothesis and all three nonsingularity assumptions.
+[SOLUTION.md](SOLUTION.md) explains the proof. The similarities tested numerically
+on p. 288 are outside the conjecture.
 
-`Solution/Controls/` holds copies of files from lean-controls. Only their import lines differ.
-`Problem.lean` comes from the registry and is not kept here. No license has been chosen.
+`Solution/Controls/` holds copies of files from lean-controls with adjusted imports.
+No license has been chosen.
