@@ -4,7 +4,7 @@ on: workflow_dispatch
 
 jobs:
   certify:
-    uses: ajthor/lean-controls-checker/.github/workflows/certify.yml@0a6df3cfa9877504296b78fe1f012d53df845dc6
+    uses: ajthor/lean-controls-checker/.github/workflows/certify.yml@a27754fc57ded42f8bc35b8a718eedcf5972bb59
     permissions:
       contents: read
       id-token: write
