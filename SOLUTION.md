@@ -3,11 +3,6 @@ title: The two matrices from the Lyapunov equation have the same eigenvalues
 authors: lean-controls contributors
 license: Apache-2.0
 ai-use: Written with an AI assistant
-steps:
-  - Matrix.exists_factor_of_nonResonant
-  - Matrix.charpoly_eq_of_factor
-  - Matrix.deCockDeMoor_one
-  - solution
 ---
 
 Under the hypotheses of De Cock and De Moor’s conjecture (Problem 9.1), $P^{-1}RQ^{-1}R^T$ and $(I_n+PQ)^{-1}$ have the same characteristic polynomial, hence the same eigenvalues with algebraic multiplicities.
